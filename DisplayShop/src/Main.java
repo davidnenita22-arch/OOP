@@ -69,7 +69,6 @@ public class Main {
         }
     }
 
-    // MANAGER
     private static void createManager(String[] words, int lineNumber) {
         if (!checkWords(words, 2, lineNumber)) {
             return;
@@ -83,7 +82,6 @@ public class Main {
         parser.trace("Manager " + name + " created");
     }
 
-    // DISPLAY
     private static void createDisplay(String[] words, int lineNumber) {
         if (!checkWords(words, 5, lineNumber)) {
             return;
@@ -117,7 +115,6 @@ public class Main {
         parser.trace("Display " + display.getInfo() + " created");
     }
 
-    // ASSIGN
     private static void assign(String[] words, int lineNumber) {
         if (!checkWords(words, 3, lineNumber)) {
             return;
@@ -133,7 +130,6 @@ public class Main {
         }
     }
 
-    // COMPARE
     private static void compare(String[] words, int lineNumber) {
         if (!checkWords(words, 3, lineNumber)) {
             return;
@@ -146,7 +142,6 @@ public class Main {
         parser.info(first.compareWithMonitor(second));
     }
 
-    // ASSIST
     private static void assist(String[] words, int lineNumber) {
         if (!checkWords(words, 2, lineNumber)) {
             return;
@@ -158,7 +153,6 @@ public class Main {
         manager.assist();
     }
 
-    // BUY
     private static void buy(String[] words, int lineNumber) {
         if (!checkWords(words, 3, lineNumber)) {
             return;
