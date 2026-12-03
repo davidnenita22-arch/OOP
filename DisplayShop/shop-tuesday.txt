@@ -1,4 +1,3 @@
-# Tuesday at the shop. Not everything here is correct.
 MANAGER Carol
 DISPLAY BenQ-PD2705U 3840 2160 163.0
 DISPLAY AOC-24G2 1920 1080 abc

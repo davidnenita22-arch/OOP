@@ -5,13 +5,6 @@ public class Logger {
 
     private static LogLevel level = LogLevel.INFO;
 
-    //COMPOSITION
-    public Logger(String name) {
-        this.name = name;
-        this.formatter = new Formatter("[%l] %n: %m | %r");
-        this.sink = new ConsoleSink();
-    }
-    //AGGREGATION
     public Logger(String name, Formatter formatter, ConsoleSink sink) {
         this.name = name;
         this.formatter = formatter;

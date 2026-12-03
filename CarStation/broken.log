@@ -1,0 +1,90 @@
+{"time": "20:50:13", "level": "INFO", "logger": "north", "message": "Station north built: fuel ELECTRIC, restaurant PEOPLE, queue circular 2"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Broken station line: station.east: unknown queue type teleport"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Broken station line: station.west: unknown fuel DIESEL"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Broken station line: station.south: a circular queue needs a capacity bigger than 0"}
+{"time": "20:50:13", "level": "INFO", "logger": "tiny", "message": "Station tiny built: fuel GAS, restaurant NONE, queue circular 1"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 1 (ELECTRIC ROBOTS, dining: true, consumption: 18)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 2 (ELECTRIC PEOPLE, dining: false, consumption: 12)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 3 (ELECTRIC PEOPLE, dining: true, consumption: 42)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 4 (ELECTRIC PEOPLE, dining: false, consumption: 54)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 5 (GAS PEOPLE, dining: true, consumption: 27)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 6 (ELECTRIC PEOPLE, dining: false, consumption: 31)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 7 (GAS PEOPLE, dining: true, consumption: 58)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 8 (GAS PEOPLE, dining: true, consumption: 16)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 9 (GAS ROBOTS, dining: false, consumption: 12)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 10 (GAS PEOPLE, dining: false, consumption: 34)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 11 (ELECTRIC ROBOTS, dining: false, consumption: 49)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 12 (GAS PEOPLE, dining: false, consumption: 12)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 13 (ELECTRIC ROBOTS, dining: false, consumption: 24)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 14 (ELECTRIC ROBOTS, dining: true, consumption: 50)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 15 (GAS PEOPLE, dining: true, consumption: 23)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 16 (GAS PEOPLE, dining: false, consumption: 20)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 17 (ELECTRIC PEOPLE, dining: true, consumption: 27)"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Reader", "message": "Car rejected: car 32: expected 5 fields, got 4 (\"32 ELECTRIC PEOPLE 16\")"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Reader", "message": "Car rejected: car 31: negative consumption -31"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 18 (ELECTRIC ROBOTS, dining: false, consumption: 59)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 19 (ELECTRIC PEOPLE, dining: false, consumption: 30)"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Reader", "message": "Car rejected: car 33: consumption is not a number: lots"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 20 (GAS ROBOTS, dining: true, consumption: 46)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 21 (GAS PEOPLE, dining: false, consumption: 35)"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Reader", "message": "Car rejected: car 29: unknown type HYDROGEN"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 22 (GAS PEOPLE, dining: true, consumption: 25)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 23 (GAS ROBOTS, dining: false, consumption: 35)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 24 (GAS PEOPLE, dining: false, consumption: 18)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 25 (GAS PEOPLE, dining: false, consumption: 17)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 26 (ELECTRIC PEOPLE, dining: false, consumption: 37)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 27 (ELECTRIC ROBOTS, dining: true, consumption: 39)"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Reader", "message": "Car rejected: car 30: no passengers"}
+{"time": "20:50:13", "level": "TRACE", "logger": "Reader", "message": "Read car 28 (GAS PEOPLE, dining: false, consumption: 17)"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Car not served: no station for car 1 (ELECTRIC ROBOTS, dining: true, consumption: 18)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "north", "message": "Car 2 added to the queue of north (1 waiting)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "north", "message": "Car 3 added to the queue of north (2 waiting)"}
+{"time": "20:50:13", "level": "WARN", "logger": "Dispatcher", "message": "Station north is full, trying the next one for car 4"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Car not served: no station for car 4 (ELECTRIC PEOPLE, dining: false, consumption: 54)"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Car not served: no station for car 5 (GAS PEOPLE, dining: true, consumption: 27)"}
+{"time": "20:50:13", "level": "WARN", "logger": "Dispatcher", "message": "Station north is full, trying the next one for car 6"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Car not served: no station for car 6 (ELECTRIC PEOPLE, dining: false, consumption: 31)"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Car not served: no station for car 7 (GAS PEOPLE, dining: true, consumption: 58)"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Car not served: no station for car 8 (GAS PEOPLE, dining: true, consumption: 16)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "tiny", "message": "Car 9 added to the queue of tiny (1 waiting)"}
+{"time": "20:50:13", "level": "WARN", "logger": "Dispatcher", "message": "Station tiny is full, trying the next one for car 10"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Car not served: no station for car 10 (GAS PEOPLE, dining: false, consumption: 34)"}
+{"time": "20:50:13", "level": "WARN", "logger": "Dispatcher", "message": "Station north is full, trying the next one for car 11"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Car not served: no station for car 11 (ELECTRIC ROBOTS, dining: false, consumption: 49)"}
+{"time": "20:50:13", "level": "WARN", "logger": "Dispatcher", "message": "Station tiny is full, trying the next one for car 12"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Car not served: no station for car 12 (GAS PEOPLE, dining: false, consumption: 12)"}
+{"time": "20:50:13", "level": "WARN", "logger": "Dispatcher", "message": "Station north is full, trying the next one for car 13"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Car not served: no station for car 13 (ELECTRIC ROBOTS, dining: false, consumption: 24)"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Car not served: no station for car 14 (ELECTRIC ROBOTS, dining: true, consumption: 50)"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Car not served: no station for car 15 (GAS PEOPLE, dining: true, consumption: 23)"}
+{"time": "20:50:13", "level": "WARN", "logger": "Dispatcher", "message": "Station tiny is full, trying the next one for car 16"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Car not served: no station for car 16 (GAS PEOPLE, dining: false, consumption: 20)"}
+{"time": "20:50:13", "level": "WARN", "logger": "Dispatcher", "message": "Station north is full, trying the next one for car 17"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Car not served: no station for car 17 (ELECTRIC PEOPLE, dining: true, consumption: 27)"}
+{"time": "20:50:13", "level": "WARN", "logger": "Dispatcher", "message": "Station north is full, trying the next one for car 18"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Car not served: no station for car 18 (ELECTRIC ROBOTS, dining: false, consumption: 59)"}
+{"time": "20:50:13", "level": "WARN", "logger": "Dispatcher", "message": "Station north is full, trying the next one for car 19"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Car not served: no station for car 19 (ELECTRIC PEOPLE, dining: false, consumption: 30)"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Car not served: no station for car 20 (GAS ROBOTS, dining: true, consumption: 46)"}
+{"time": "20:50:13", "level": "WARN", "logger": "Dispatcher", "message": "Station tiny is full, trying the next one for car 21"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Car not served: no station for car 21 (GAS PEOPLE, dining: false, consumption: 35)"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Car not served: no station for car 22 (GAS PEOPLE, dining: true, consumption: 25)"}
+{"time": "20:50:13", "level": "WARN", "logger": "Dispatcher", "message": "Station tiny is full, trying the next one for car 23"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Car not served: no station for car 23 (GAS ROBOTS, dining: false, consumption: 35)"}
+{"time": "20:50:13", "level": "WARN", "logger": "Dispatcher", "message": "Station tiny is full, trying the next one for car 24"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Car not served: no station for car 24 (GAS PEOPLE, dining: false, consumption: 18)"}
+{"time": "20:50:13", "level": "WARN", "logger": "Dispatcher", "message": "Station tiny is full, trying the next one for car 25"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Car not served: no station for car 25 (GAS PEOPLE, dining: false, consumption: 17)"}
+{"time": "20:50:13", "level": "WARN", "logger": "Dispatcher", "message": "Station north is full, trying the next one for car 26"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Car not served: no station for car 26 (ELECTRIC PEOPLE, dining: false, consumption: 37)"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Car not served: no station for car 27 (ELECTRIC ROBOTS, dining: true, consumption: 39)"}
+{"time": "20:50:13", "level": "WARN", "logger": "Dispatcher", "message": "Station tiny is full, trying the next one for car 28"}
+{"time": "20:50:13", "level": "ERROR", "logger": "Main", "message": "Car not served: no station for car 28 (GAS PEOPLE, dining: false, consumption: 17)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "north", "message": "Refueling electric car 2 with 12 kWh"}
+{"time": "20:50:13", "level": "TRACE", "logger": "north", "message": "Serving dinner to people in car 3"}
+{"time": "20:50:13", "level": "TRACE", "logger": "north", "message": "Refueling electric car 3 with 42 kWh"}
+{"time": "20:50:13", "level": "INFO", "logger": "north", "message": "Station north served 2 car(s)"}
+{"time": "20:50:13", "level": "TRACE", "logger": "tiny", "message": "Refueling gas car 9 with 12 liters"}
+{"time": "20:50:13", "level": "INFO", "logger": "tiny", "message": "Station tiny served 1 car(s)"}
+{"time": "20:50:13", "level": "INFO", "logger": "Main", "message": "Stats: {\"TOTAL\": 33, \"REJECTED\": 5, \"ELECTRIC\": 2, \"GAS\": 1, \"PEOPLE\": 2, \"ROBOTS\": 1, \"DINING\": 1, \"NOT_DINING\": 2, \"DINING_BY\": {\"PEOPLE\": 1, \"ROBOTS\": 0}, \"CONSUMPTION\": {\"ELECTRIC\": 54, \"GAS\": 12}}"}
+{"time": "20:50:13", "level": "INFO", "logger": "Main", "message": "Result: served: 3, rejected: 5, unserved: 25"}

@@ -1,4 +1,4 @@
-# Monday at the shop. Everything here should work.
+# Monday at the shop.
 MANAGER Bob
 MANAGER Alice
 DISPLAY Dell-U2723QE 3840 2160 163.0
@@ -14,6 +14,5 @@ COMPARE Dell-U2723QE Apple-StudioDisplay
 ASSIST Bob
 BUY LG-27GP850 Bob
 ASSIST Bob
-# Bob sells the Dell. Alice also had it. What does Alice show now?
 BUY Dell-U2723QE Bob
 ASSIST Alice

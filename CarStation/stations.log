@@ -1,0 +1,30 @@
+[INFO] north: Station north built: fuel ELECTRIC, restaurant PEOPLE, queue circular 8
+[INFO] south: Station south built: fuel ELECTRIC, restaurant ROBOTS, queue linked
+[INFO] express: Station express built: fuel GAS, restaurant NONE, queue circular 4
+[INFO] east: Station east built: fuel GAS, restaurant PEOPLE, queue linked
+[INFO] west: Station west built: fuel GAS, restaurant ROBOTS, queue circular 8
+[ERROR] Reader: Car rejected: car 32: expected 5 fields, got 4 ("32 ELECTRIC PEOPLE 16")
+[ERROR] Reader: Car rejected: car 31: negative consumption -31
+[ERROR] Reader: Car rejected: car 33: consumption is not a number: lots
+[ERROR] Reader: Car rejected: car 29: unknown type HYDROGEN
+[ERROR] Reader: Car rejected: car 30: no passengers
+[INFO] north: Station north served 3 car(s)
+[INFO] south: Station south served 1 car(s)
+[INFO] east: Station east served 1 car(s)
+[INFO] north: Station north served 1 car(s)
+[INFO] express: Station express served 2 car(s)
+[INFO] east: Station east served 2 car(s)
+[INFO] north: Station north served 2 car(s)
+[INFO] south: Station south served 1 car(s)
+[INFO] express: Station express served 1 car(s)
+[INFO] east: Station east served 1 car(s)
+[INFO] north: Station north served 3 car(s)
+[INFO] express: Station express served 1 car(s)
+[INFO] west: Station west served 1 car(s)
+[INFO] express: Station express served 4 car(s)
+[INFO] east: Station east served 1 car(s)
+[INFO] north: Station north served 1 car(s)
+[INFO] south: Station south served 1 car(s)
+[INFO] express: Station express served 1 car(s)
+[INFO] Main: Stats: {"TOTAL": 33, "REJECTED": 5, "ELECTRIC": 13, "GAS": 15, "PEOPLE": 19, "ROBOTS": 9, "DINING": 11, "NOT_DINING": 17, "DINING_BY": {"PEOPLE": 7, "ROBOTS": 4}, "CONSUMPTION": {"ELECTRIC": 472, "GAS": 395}}
+[INFO] Main: Result: served: 28, rejected: 5, unserved: 0
